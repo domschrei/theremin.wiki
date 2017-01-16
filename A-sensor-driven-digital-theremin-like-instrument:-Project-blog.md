@@ -1,4 +1,4 @@
-# A sensor-driven digital theremin-like instrument: Project blog
+***
 
 *TL;DR:* I developed a sensor-driven, Theremin-like instrument powered by a plain old computer with some interesting and fun features. If you want to build one yourself, visit the main page of this repository.
 
