@@ -4,6 +4,8 @@
 
 ***
 
+![All of the periphery I use for playing: The instrument itself, a triple foot switch, and some cupboard "gloves" which look idiotic but provide an optimal surface for the sensors](https://github.com/domschrei/theremin/blob/master/img/theremin-periphery-small.jpg)
+
 Over the course of the last two weeks, I developed a sensor-driven, Theremin-like instrument, being played completely touchless. In the context of a study project in 2015, I got in touch with <a href="https://www.tinkerforge.com/en/">Tinkerforge</a> sensors providing high-level access to interesting sensor data. At that time I thought that it would be neat to make some kind of Theremin out of the distance sensors. Now, I actually went through with it and developed a framework featuring fun and interesting ways to play the instrument.
 
 ## A software proof-of-concept
@@ -24,6 +26,9 @@ Concerning the Tinkerforge sensors, I had to install the daemon `brickd` (needed
 
 ## Connecting
 
+
+![The blueprint for all the components](https://github.com/domschrei/theremin/blob/master/img/blueprint.png)
+
 When first connecting the sensor data from the Tinkerforge API with my application's audio output, I was disappointed. The latency was far too high (maybe a fourth of a second of reaction time until a change of the hand's position resulted in a different tone), and there was very much noise and many unjustifiable frequency jumps.
 
 The latency problem was fixed after a short look into the documentation: the master brick would calculate the moving average out of ten sensor values by default, which naturally made the latency grow. I turned the moving average completely off.
@@ -33,6 +38,8 @@ I also calibrated the application to only accept distance values inside a sane r
 Since this point, the theremin has been actually playable – the application made a clear tone appear which depended on the two hand's positions. Now the fun part of adding various features to playing the instrument could begin.
 
 ## Enhancing
+
+![A simple interface showing information about the instrument's current state](https://github.com/domschrei/theremin/blob/master/img/ui.jpg)
 
 A difficult part of playing the instrument is intonation, as there is no feedback whether you have hit the right tone – apart from the audio that plays. It is challenging (and fun!) to learn how much you have to move your hand to get a third, a fourth and so on. For the fine-tuning, I have implemented different types of frequency alignment which one could call "autotune": one of the modes aggressively shifts the current frequency to the halftone which has the minimal distance to this frequency. This produces jumps in frequency but ensures that you aren't off by a fraction of a tone. Another mode is the "smooth autotune" which pushes the current tone _towards_ the next halftone but still allows all frequencies in-between (you could say that it gets more probable to hit a proper halftone). You can also turn autotune completely off such that you are on your own finding the exact frequency.
 
