@@ -39,6 +39,9 @@ The latency problem was fixed after a short look into the documentation: the mas
 
 I also calibrated the application to only accept distance values inside a sane range interval where one's hands can conveniently be moved to (the sensors have a maximal range of four meters!). The frequency jumps came from the bumpy and irregular surface of the hands, which cannot inherently be fixed – a constraint of the instrument caused by the hardware I chose. Consequently, I cut out two large circles of cardboard and sticked some straps on one side of them. With the flat cardboard directly beneath the hands, the ultrasonic waves get reflected very well, which finally lead to a clear and reliably "correct" tone.
 
+![Two cupboard "gloves" for better sensor recognition and less noise](https://github.com/domschrei/theremin/blob/master/img/cupboard.jpg)  
+_Two cupboard "gloves" for better sensor recognition and less noise_
+
 Since this point, the theremin has been actually playable – the application made a clear tone appear which depended on the two hand's positions. Now the fun part of adding various features to playing the instrument could begin.
 
 ## Enhancing
@@ -54,4 +57,4 @@ Due to the purely digital audio synthesis, there are many possibilities to tweak
 
 I wasn't sure if I could build a device out of these sensors which could actually be considered an _instrument_, and not only a toy or a funny gadget. I practised a bit and am confident to say that it can actually be used as an instrument, with different possible playstyles and the potential to play many melodies (although maybe not the fastest and most complex ones). Of course, there are major drawbacks of my instrument compared to a conventional theremin, namely the much lower accuracy and less opportunities to do fine, subtle variations (like tremoli). But there are also some benefits like its low price, its potential to tinker with the audio output however you wish and, as a consequence, creative new playstyles like playing in two voices or with an auto-tune enabled.
 
-If you would like to build such an instrument of your own, just visit my <a href="http://github.com/domschrei/theremin">Github project page</a> to learn how to get started. The code is GPL-licenced, so you are free to use, modify and redistribute it as long as the modified code is accessible and usable under the same terms. If you have a problem or an idea to share, please do so on the github page – I am looking forward to hearing from you! 
+If you would like to build such an instrument of your own, just read the README on this repository's main page to learn how to get started. The code is GPL-licenced, so you are free to use, modify and redistribute it as long as the modified code is accessible and usable under the same terms. If you have a problem or an idea to share, please do so on the github page – I am looking forward to hearing from you! 
