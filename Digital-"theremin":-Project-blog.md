@@ -1,6 +1,6 @@
 ***
 
-*TL;DR:* I developed a sensor-driven, Theremin-like instrument powered by a plain old computer with some interesting and fun features. If you want to build one yourself, visit the main page of this repository.
+*TL;DR:* I developed a sensor-driven, Theremin-like instrument powered by a plain old computer with some interesting and fun features (see [this little demo](http://dominikschreiber.de/vid/theremin-demo.webm)). If you want to build one yourself, visit the main page of this repository.
 
 ***
 
