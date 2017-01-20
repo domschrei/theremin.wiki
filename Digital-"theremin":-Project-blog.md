@@ -40,11 +40,10 @@ When first connecting the sensor data from the Tinkerforge API with my applicati
 
 The latency problem was fixed after a short look into the documentation: the master brick would calculate the moving average out of ten sensor values by default, which naturally made the latency grow. I turned the moving average completely off.
 
-I also calibrated the application to only accept distance values inside a sane range interval where one's hands can conveniently be moved to (the sensors have a maximal range of four meters!). The frequency jumps came from the bumpy and irregular surface of the hands, which cannot inherently be fixed – a constraint of the instrument caused by the hardware I chose. Consequently, I cut out two large circles of cardboard and sticked some straps on one side of them. With the flat cardboard directly beneath the hands, the ultrasonic waves get reflected very well, which finally lead to a clear and reliably "correct" tone.
+I also calibrated the application to only accept distance values inside a sane range interval where one's hands can conveniently be moved to (the sensors have a maximal range of four meters!). The frequency jumps came from the bumpy and irregular surface of the hands, which cannot inherently be fixed – a constraint of the instrument caused by the hardware I chose. Consequently, I cut out two large circles of cardboard and sticked some straps on one side of them (duct tape rocks!). With the flat cardboard directly beneath the hands, the ultrasonic waves get reflected very well, which finally lead to a clear and reliably "correct" tone.
 
 ![Two cupboard "gloves" for better sensor recognition and less noise](https://github.com/domschrei/theremin/blob/master/img/cupboard.jpg)  
 _Two cupboard "gloves" for better sensor recognition and less noise_
-
 
 Since this point, the theremin has been fully playable – the application made a clear tone appear which depended on the two hand's positions.  
 For the visuals and to essentially "blackbox" the sensors (quite literally), I took a small box (which could have been much smaller if it wasn't for the long bricklet-brick connection cables I bought) and crammed the brick and the bricklets into it, such that all that peaks out is the two sensors and the mini USB port.
