@@ -42,7 +42,12 @@ I also calibrated the application to only accept distance values inside a sane r
 ![Two cupboard "gloves" for better sensor recognition and less noise](https://github.com/domschrei/theremin/blob/master/img/cupboard.jpg)  
 _Two cupboard "gloves" for better sensor recognition and less noise_
 
-Since this point, the theremin has been actually playable – the application made a clear tone appear which depended on the two hand's positions. Now the fun part of adding various features to playing the instrument could begin.
+
+Since this point, the theremin has been fully playable – the application made a clear tone appear which depended on the two hand's positions.  
+For the visuals and to essentially "blackbox" the sensors (quite literally), I took a small box (which could have been much smaller if it wasn't for the long bricklet-brick connection cables I bought) and crammed the brick and the bricklets into it, such that all that peaks out is the two sensors and the mini USB port.
+
+![One of the two sensors tucked into the box](https://github.com/domschrei/theremin/blob/master/img/theremin-inside.jpg)  
+_One of the two sensors tucked into the box_
 
 ## Enhancing
 
