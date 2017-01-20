@@ -60,6 +60,9 @@ _A simple interface showing information about the instrument's current state_
 
 For the fine-tuning of the frequency, I have implemented different types of frequency alignment which one could call "autotune": one of the modes aggressively shifts the current frequency to the halftone which has the minimal distance to this frequency. This produces jumps in frequency but ensures that you aren't off by a fraction of a tone. Another mode is the "smooth autotune" which pushes the current tone _towards_ the next halftone but still allows all frequencies in-between (you could say that it gets more probable to hit a proper halftone). You can also turn autotune completely off such that you are on your own finding the exact frequency.
 
+![How the different modes change the time-dependant frequency](https://github.com/domschrei/theremin/blob/master/img/frequency-alignment.png)  
+_How the different modes change the time-dependant frequency_
+
 Due to the purely digital audio synthesis, there are many possibilities to tweak the instrument. Being triggered by one of the pedals, the currently playing note can be "locked" so that it will continue to play even if you move your hand. This way, you can play in two voices, with a sustained note and a melody voice. With another pedal, the currently playing note (not the locked one, though, if there is one) will be played an octave higher. This widens the pitch range of the instrument by another octave and enables easy octave jumps in certain songs. The third pedal changes the waveform. I implemented some pretty random waveforms (amongst others, there is a _singleslit_ waveform and a narrowly scaled _gauss_ function) with very varying results – some sound very aggressive while others are soft and smooth.
 
 ## Conclusion, or: Is it an instrument?
