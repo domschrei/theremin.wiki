@@ -53,10 +53,10 @@ _One of the two sensors tucked into the box_
 
 ## Enhancing
 
+A difficult part of playing the instrument is intonation, as there is no feedback whether you have hit the right tone – apart from the audio that plays. It is challenging (and fun!) to learn how much you have to move your hand to get a third, a fourth and so on. To support the player with finding the right notes, I added a real-time display where the current note as well as some other information is shown. The two bars visualize the relative volume and frequency at the moment, and inside the black square the note name which most closely fits the current frequency is shown. The more exact the frequency fits the note, the brighter it is displayed. The display also shows when events like the ones from the foot switch are triggered.
+
 ![A simple interface showing information about the instrument's current state](https://github.com/domschrei/theremin/blob/master/img/ui.jpg)  
 _A simple interface showing information about the instrument's current state_
-
-A difficult part of playing the instrument is intonation, as there is no feedback whether you have hit the right tone – apart from the audio that plays. It is challenging (and fun!) to learn how much you have to move your hand to get a third, a fourth and so on. To support the player with finding the right notes, I added a real-time display where the current note as well as some other information is shown. The two bars visualize the relative volume and frequency at the moment, and inside the black square the note name which most closely fits the current frequency is shown. The more exact the frequency fits the note, the brighter it is displayed. The display also shows when events like the ones from the foot switch are triggered.
 
 For the fine-tuning of the frequency, I have implemented different types of frequency alignment which one could call "autotune": one of the modes aggressively shifts the current frequency to the halftone which has the minimal distance to this frequency. This produces jumps in frequency but ensures that you aren't off by a fraction of a tone. Another mode is the "smooth autotune" which pushes the current tone _towards_ the next halftone but still allows all frequencies in-between (you could say that it gets more probable to hit a proper halftone). You can also turn autotune completely off such that you are on your own finding the exact frequency.
 
