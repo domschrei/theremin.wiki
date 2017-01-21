@@ -1,6 +1,6 @@
 ***
 
-*TL;DR:* I developed a sensor-driven, Theremin-like instrument powered by a plain old computer with some interesting and fun features (see [this little demo](http://dominikschreiber.de/vid/theremin-demo.webm)). If you want to build one yourself, visit the main page of this repository.
+*TL;DR:* I developed a sensor-driven, Theremin-like instrument powered by a plain old computer with some interesting and fun features (see [this little demo](http://dominikschreiber.de/vid/theremin-demo.webm)). If you want to build one yourself, visit [the main page of this repository](https://github.com/domschrei/theremin).
 
 _Used technologies: [Tinkerforge](https://www.tinkerforge.com/de/doc/), C++ with [SDL](http://libsdl.org/) libraries and [CMake](https://cmake.org/) for building_
 
@@ -31,7 +31,7 @@ I decided to use Tinkerforge sensors as they seemed to provide nice and easy app
 
 The foot switch turned out to be plug-and-play: the three pedals work just like keyboard keys, triggering the events for the letters "a", "b", and "c". Those events are really easy to catch using the SDL Event interface. 
 
-Concerning the Tinkerforge sensors, I had to install the daemon `brickd` (needed for communication between the master brick and my application) and the UI assistant `brickv` (for initially fetching the needed UIDs of the two sensors). After starting the daemon (with superuser rights!), a connection via the USB cable was established instantly.
+Concerning the Tinkerforge sensors, I had to install the daemon `brickd` (needed for communication between the master brick and my application) and the UI assistant `brickv` (for initially fetching the needed UIDs of the two sensors). After starting the daemon, a connection via the USB cable was established instantly.
 
 ## Connecting
 
