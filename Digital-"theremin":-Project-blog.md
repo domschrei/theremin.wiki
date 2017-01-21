@@ -53,6 +53,11 @@ For the visuals and to essentially "blackbox" the sensors (quite literally), I t
 ![One of the two sensors tucked into the box](http://dominikschreiber.de/theremin/theremin-inside.jpg)  
 _One of the two sensors tucked into the box_
 
+![The finished theremin box](http://dominikschreiber.de/theremin/theremin-box.jpg)  
+_The finished (and painted) theremin box_
+
+Now I had a nice little black-box of sensors. Time to abstract from the periphery and get into improving the software side.
+
 ## Enhancing
 
 A difficult part of playing the instrument is intonation, as there is no feedback whether you have hit the right tone – apart from the audio that plays. It is challenging (and fun!) to learn how much you have to move your hand to get a third, a fourth and so on. To support the player with finding the right notes, I added a real-time display where the current note as well as some other information is shown. The two bars visualize the relative volume and frequency at the moment, and inside the black square the note name which most closely fits the current frequency is shown. The more exact the frequency fits the note, the brighter it is displayed. The display also shows when events like the ones from the foot switch are triggered.
